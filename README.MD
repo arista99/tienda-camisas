@@ -180,7 +180,7 @@ Contraseña:
 * Gestionar Pedidos
 ![PEDIDOS](screenshots/gestionar_pedidos.png)
 * Gestión de perfil
-![PERFIL](screenshots/gestionar_pedidos.png)
+![PERFIL](screenshots/gestionar_perfil.png)
 ```
 
 ---
